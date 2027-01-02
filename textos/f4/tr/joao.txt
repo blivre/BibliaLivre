@@ -74,7 +74,7 @@ Trad. alt. “graça por graça”, ou: “graça em lugar de graça”
 \v Joao.1.17
 Pois a Lei foi dada por Moisés; a graça e a verdade vieram por Jesus Cristo.
 \v Joao.1.18
-Ningúem jamais viu Deus; o unigênito
+Ninguém jamais viu Deus; o unigênito
  Filho
 ,
 \fn
@@ -1066,7 +1066,7 @@ Lit. ele
 Eles responderam, e disseram-lhe: “Tu és também da Galileia? Pesquisa e vê que nenhum profeta se levantou 
 da Galileia”.
 \fn
-N4 não não contém o texto de João 7:53 a 8:11
+N4 não contém o texto de João 7:53 a 8:11
 \*fn
 \v Joao.7.53
 E cada um foi para sua casa.
@@ -1371,7 +1371,7 @@ E ele disse: “Creio, Senhor”; e o adorou.
 \v Joao.9.39
 E Jesus disse: “Eu vim a este mundo para julgamento, para que os que não veem vejam; e os que veem fiquem cegos”.
 \v Joao.9.40
-E uns dos dos fariseus que estavam com ele ouviram isso e lhe disseram: “Acaso também nós somos cegos?”
+E uns dos fariseus que estavam com ele ouviram isso e lhe disseram: “Acaso também nós somos cegos?”
 \v Joao.9.41
 Jesus lhes disse: “Se vós fôsseis cegos, não teríeis pecado; mas, como agora dizeis: ‘Vemos’; por isso o vosso 
 pecado permanece.
